@@ -1,5 +1,5 @@
  # Project Introduction กล่องพยากรณ์อากาศสุดอัจฉริยะ!!
-สวัสดีครับ พวกเรากลุ่ม 4 Yod Kuman ขอเสนอโปรเจค "Weather Today" โดยเป็นโปรเจค Microcontroller Arduino เกี่ยวกับ การพยากรณ์อุณหภูมิ สภาพฝนฟ้าอากาศในแต่ละวัน โดยมีการแจ้งเตือนผ่านระบบLine หลักการทำงาน มาจากระบบSensor ตรวจจับอุณหภูมิ ความชื้น และปริมาณน้ำฝน ในขณะนั้นซึ่งตัว
+สวัสดีครับ พวกเรากลุ่ม `4 Yod Kuman` ขอเสนอโปรเจค "Weather Today" โดยเป็นโปรเจค Microcontroller Arduino เกี่ยวกับ การพยากรณ์อุณหภูมิ สภาพฝนฟ้าอากาศในแต่ละวัน โดยมีการแจ้งเตือนผ่านระบบLine หลักการทำงาน มาจากระบบSensor ตรวจจับอุณหภูมิ ความชื้น และปริมาณน้ำฝน ในขณะนั้นซึ่งตัว
 ผลิตภัณฑ์ในโปรเจคของเรานั้นมีชื่อว่า "Intelligent Weather Box" สิ่งนี้เป็นสิ่งที่เป็นประโยชน์ต่อผู้ใช้งานเป็นอย่างมาก ทำให้ผู้ใช้งานสามารถรู้อุณหภูมิ ความชื้น 
 ในทุกๆเวลาตามที่เรากำหนดจะให้แจ้งเตือนแล้ว ยังสามรถรู้ได้ว่าฝนกำลังจะตกหรือไม่ และแจ้งเตือนผู้ใช้งานเมื่อฝนตกผ่านระบบLine ซึ่งสะดวกต่อผู้ใช้งานในปัจจุบัน
 ![](https://66.media.tumblr.com/d0ff910289719eeedc58f78b988bd0d0/tumblr_pqu19tZ9eR1yo55ppo1_1280.jpg)
@@ -76,6 +76,7 @@
 # Notification การแจ้งเตือนผ่านระบบ Line สู่ผู้ใช้งาน
     เมื่อเราทำการ `upload` โค้ดและ `ESP82660` ได้ทำการเชื่อมต่อผ่านแล้ว เซนเซอร์จะทำการอ่านค่าอุณหภูมิ ความชื้นและปริมาณน้ำฝน จากนั้นมีการแจ้งเตือนส่งถึง `user` ที่เราได้เลือกเอาไว้ ในส่วนของข้อมูลที่แจ้งเตือนผ่าน LINEจะมีการเรียงลำดับข้อมูลดังนี้
 ![](https://66.media.tumblr.com/8b2e7325a1454aeccff01fe4ad953ddc/tumblr_pquccvxU0H1yo55ppo1_500.jpg)
+
 | อันดับ | หัวข้อ                |ข้อมูลที่ได้                   |
 | ------------- | ---------------------- | -------------------------- |
 | 1 | `อุณหภูมิ` | เป็นการแจ้งข้อมูลอุณหภูมิ ณ สถานที่ๆเราได้ติดตั้งเครื่องเอาไว้ จะแจ้งเป็นองศาเซลเซียส (c) |
@@ -84,4 +85,32 @@
 | 4 | `เตือนฝนตก` | เป็นการแจ้งเตือนในกรณีที่พบปริมาณน้ำฝน นอกเหนือจากสภาพอากาศทั่วไป จะแจ้งเตือนให้ user ได้เตรียมตัวรับมือกับฝนที่เกิดขึ้น |
 | 5 | `กราฟสรุป` | เป็นการสรุปข้อมูลอุณหภูมิจากเวลาที่ได้ตั้งไว้ เพื่อบอกถึงอัตรการเปลี่ยนแปลงของอุณหภูมิ และความชื้นทุกๆช่วงเวลานั้นที่มีการเปลี่ยนแปลง |
 ## Example notification ตัวอย่างข้อความแจ้งเตือนให้กับผู้ใช้งาน
-* 
+* Normal สภาพอากาศปกติ
+![](https://66.media.tumblr.com/a790f8a3b73bb95ba1a3535a63edc20c/tumblr_pqudcxgGLC1yo55ppo2_400.jpg)
+* Raining เมื่อฝนกำลังตก
+![](https://66.media.tumblr.com/138044d5ddfad9b09d29bfdbabb7ac61/tumblr_pque7mtpMo1yo55ppo2_400.jpg)
+* Graph กราฟแสดงอุณหภูมิและความชื้นในอากาศ
+
+![](https://66.media.tumblr.com/95f485eb294f23fe2948cf19d0ab9630/tumblr_pque7mtpMo1yo55ppo1_500.jpg)
+![](https://66.media.tumblr.com/918cd74a76b080521ed603fab581ac53/tumblr_pquepyNZcx1yo55ppo1_1280.jpg)
+***
+# Members
+|  | Name-Lastname                |GitHub Username                   |StudentID                   |
+| ------------- | ---------------------- | -------------------------- |-------------------------- |
+| ![](https://66.media.tumblr.com/e19283505e4574ed21ba7d187769e90d/tumblr_pqufduluQd1yo55ppo1_100.jpg) | Pattharanan Ruengchana | [@PattharananZ](https://github.com/PattharananZ) |61070156 |
+| ![](https://66.media.tumblr.com/4d7fc9f691f8267bd3b1a4f157b1eaf5/tumblr_pqufduluQd1yo55ppo2_100.jpg) | Rattasit Sangwanpet | [@toeyratsit](https://github.com/toeyratsit) |61070184 |
+| ![](https://66.media.tumblr.com/a3e2f34ac3eba78194d768b8f0713ac1/tumblr_pqufduluQd1yo55ppo4_100.jpg) | Wareerat Pinkaraket | [@pamnana](https://github.com/pamnana) |61070206 |
+| ![](https://66.media.tumblr.com/dea0cbbf5cb6aca6b9b51a6a0176c31a/tumblr_pqufduluQd1yo55ppo3_100.jpg) | Sarunpon Chaichitatorn | [@pengsrp](https://github.com/pengsrp) |61070217 |
+***
+# Assistant Teacher
+|  | Name                |Lastname                |
+| ------------- | ---------------------- | -------------------------- |
+| ![](https://66.media.tumblr.com/61ef10bca2131a7b9546a9711ddc60a8/tumblr_pqug7ucP161yo55ppo2_100.jpg) | Asst. Prof. Dr.kitsuchart | pasupa |
+| ![](https://66.media.tumblr.com/9c76e350e84df8f7166b87b697256f61/tumblr_pqug7ucP161yo55ppo1_100.jpg) | Asst. Prof. Dr.Panwit  | Tuwanut |
+
+Readme.md และ Source codeนี้ เป็นส่วนหนึ่งของวิชา การสร้างโปรแกรมคอมพิวเตอร์ Computer Programming
+หลักสูตรวิทยาศาสตร์บัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ
+ภาคเรียนที่ 2 ปีการศึกษา 2561
+คณะเทคโนโลยีสารสนเทศ IT (Faculty of Information Technology, KMITL)
+สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง
+***
